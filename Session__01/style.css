@@ -1,0 +1,20 @@
+.item{
+    background-color: antiquewhite;
+    width: 32%;
+    text-align: center;
+    display: inline-block;
+}
+
+.item img{
+    width: 100%;
+}
+span{
+    color: blue;
+}
+ .parent{
+    text-align: center;
+} 
+p{
+  font-size: 50px;
+  font-family: Oswlad, sans-serif;
+}

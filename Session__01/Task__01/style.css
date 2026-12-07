@@ -1,0 +1,11 @@
+
+hr{
+    border-top: 5px solid red;
+}
+.parent{
+    text-align: center;
+}
+.item{
+    display: inline-block;
+    text-align: left;
+}
